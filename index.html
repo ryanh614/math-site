@@ -11,240 +11,214 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ryan Hausner</title>
+  <title>Ryan Hausner · Applied and Computational Mathematics</title>
+  <meta name="description" content="Papers, research, and projects by Ryan Hausner, applied and computational mathematics student at USC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <style>
-    hr {
-      border: 1px solid black;
-      margin: 20px 0;
-    }
-  </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Ryan Hausner</h1>
-    <p>A collection of mathematical papers, research, and projects ranging from abstract algebra to machine learning. 
-      This website is a portfolio of my work and a way to share my work in mathematics with others. Feel free to reach out if you have any questions or would like to collaborate on a project in the future. 
-    </p>
-    <nav>
-      <ul>
-        <li><a href="#papers">Papers</a></li>
-        <li><a href="#preprints">Preprints</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#conferences">Conferences & Presentations</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#tech-stack">Tech Stack</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <section id="papers">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="mark" href="#top">Ryan Hausner</a>
+      <nav aria-label="Sections">
+        <a href="#research">Research</a>
+        <a href="#papers">Papers</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Ryan Hausner</h1>
+        <p class="role">Applied and Computational Mathematics, University of Southern California</p>
+        <p class="lede">I work on mathematical modeling, numerical methods, and statistical learning. This site collects my papers, research, and projects, from abstract algebra to machine learning.</p>
+        <ul class="hero-links">
+          <li><a href="mailto:r.hausner14@gmail.com">Email</a></li>
+          <li><a href="https://github.com/ryanh614" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ryan-hausner-9b3802238/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <figure class="hero-plot" aria-hidden="true">
+        <svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M24 0H0V24" fill="none" class="grid-line"/>
+            </pattern>
+          </defs>
+          <rect width="480" height="300" fill="url(#grid)"/>
+          <line x1="0" y1="150" x2="480" y2="150" class="axis"/>
+          <line x1="24" y1="0" x2="24" y2="300" class="axis"/>
+          <path id="envelope-top" class="envelope"/>
+          <path id="envelope-bottom" class="envelope"/>
+          <path id="wave" class="wave"/>
+        </svg>
+        <figcaption><i>p</i>(<i>t</i>) = <i>e</i><sup>−<i>t</i>/τ</sup> cos <i>ωt</i>, a decaying impulse response</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <section id="research" class="block">
+      <h2>Research</h2>
+
+      <article class="work">
+        <p class="kind">Preprint, March 2026</p>
+        <h3><a href="spotify_research.pdf" target="_blank" rel="noopener">Genre and Temporal Dynamics in Spotify Popularity Prediction</a></h3>
+        <p>OLS with genre–year interactions and random forests on a large Spotify track dataset, examining how audio features and genre relate to popularity over time.</p>
+        <div class="cite">
+          <p id="cite-spotify">Hausner, R. (2026). <i>Genre and temporal dynamics in Spotify popularity prediction.</i> SocArXiv. <a href="https://doi.org/10.31235/osf.io/vba8f_v1" target="_blank" rel="noopener">https://doi.org/10.31235/osf.io/vba8f_v1</a></p>
+          <button type="button" class="copy" data-target="cite-spotify">Copy citation</button>
+        </div>
+      </article>
+
+      <article class="work">
+        <p class="kind">Poster, USC Undergraduate Symposium for Creative and Scholarly Work, April 2025</p>
+        <h3><a href="Using Finite-Difference Time (48 x 36 in).pdf" target="_blank" rel="noopener">Analyzing My Classroom: Acoustic Modeling Using the Finite-Difference Time-Domain Method</a></h3>
+        <p>We measured and simulated how sound travels in USC's DMC 157. The room's reverberation time at speaking frequencies is 14–24 seconds, against 0.6–0.7 seconds for a typical classroom. An FDTD simulation of the wave equation on the room's geometry confirmed the result.</p>
+        <details>
+          <summary>Read the full abstract</summary>
+          <p>Our senses are one of the most vital parts of how we understand our surroundings. One environment that students and faculty at USC spend most of their time in is the classroom. Sound travels as a wave, and can be described mathematically using a partial differential equation, the wave equation. We wanted to understand how sound travels in a USC classroom and compare our understanding in the real world to simulated data, using a numerical method, Finite-Difference Time-Domain (FDTD). This connects the field of acoustics with the field of mathematics. In order to accurately simulate the acoustics of the room, we needed to measure the physical properties of the room, such as the length, width, and height of the space. It is crucial to understand whether sound is going to be reflected or absorbed, and that is dependent on the material of the space. We then used a source at a position in the space and a microphone to record that source, creating an impulse response. We then analyzed these for reverberation times. By acoustically analyzing DMC 157, we found that there are extremely high reverberation times (14-24 seconds), at speaking frequencies (80-300 Hz), where an average classroom should have a reverberation time between 0.6 and 0.7 seconds. This means that the materials in DMC 157 are very reflective, causing copies of the initial sound wave to propagate, causing the initial sound to emanate for longer. We also found that as frequency increases, reverberation time decreases due to higher frequencies being more directional. Using FDTD, we ran a simulation using the numerical scheme and the geometry of the room, by playing a source and receiver in the locations that were in the classroom. The simulation confirmed our results that the reverberation in DMC 157 is very high.</p>
+        </details>
+      </article>
+    </section>
+
+    <section id="papers" class="block">
       <h2>Papers</h2>
 
-      <h3>Abstract Algebra, Number Theory, and Proof Writing</h3>
-      <ul>
-        <li>
-          <a href="Group_Theory.pdf" target="_blank"><strong>Group Theory</strong></a>:
-          An introduction to groups, subgroups, and related structures in abstract algebra.
-        </li>
-        <li>
-          <a href="Project_2.pdf" target="_blank"><strong>Quotient Groups and Applications</strong></a>:
-          Overview of quotient groups and applications to fields such as cryptography.
-        </li>
-        <li>
-          <a href="Project_1.pdf" target="_blank"><strong>Finite Induction and Binomial Theory</strong></a>:
-          Induction and Binomial Theory, thoughts on David Burton's Elementary Number Theory.
-        </li>
-      </ul>
+      <div class="group">
+        <h3 class="group-title">Abstract algebra, number theory, and proof</h3>
+        <ul class="entries">
+          <li>
+            <a class="title" href="Group_Theory.pdf" target="_blank" rel="noopener">Group Theory</a>
+            <p>An introduction to groups, subgroups, and related structures in abstract algebra.</p>
+          </li>
+          <li>
+            <a class="title" href="Project_2.pdf" target="_blank" rel="noopener">Quotient Groups and Applications</a>
+            <p>Quotient groups and their applications to fields such as cryptography.</p>
+          </li>
+          <li>
+            <a class="title" href="Project_1.pdf" target="_blank" rel="noopener">Finite Induction and Binomial Theory</a>
+            <p>Induction and the binomial theorem, with notes on Burton's <i>Elementary Number Theory</i>.</p>
+          </li>
+        </ul>
+      </div>
 
-      <h3>Combinatorics</h3>
-      <ul>
-        <li>
-          <a href="8Queens.pdf" target="_blank"><strong>Chess and Combinatorics</strong></a>:
-          A proof of why 9 queens can't be placed on an 8×8 board using combinatorics.
-        </li>
-      </ul>
+      <div class="group">
+        <h3 class="group-title">Combinatorics</h3>
+        <ul class="entries">
+          <li>
+            <a class="title" href="8Queens.pdf" target="_blank" rel="noopener">Chess and Combinatorics</a>
+            <p>A combinatorial proof that nine non-attacking queens cannot be placed on an 8&times;8 board.</p>
+          </li>
+        </ul>
+      </div>
 
-      <h3>Analysis & Calculus</h3>
-      <ul>
-        <li>
-          <a href="Euler.pdf" target="_blank"><strong>Proof of Euler's Identity and Formula</strong></a>:
-          A proof and explanation of Euler's famous identity with some applications.
-        </li>
-        <li>
-          <a href="Factorial.pdf" target="_blank"><strong>Derivative of a Factorial</strong></a>:
-          The derivative of the factorial using the Gamma function.
-        </li>
-        <li>
-          <a href="LogDif.pdf" target="_blank"><strong>Logarithmic Differentiation</strong></a>:
-          A guide on how to take derivatives of functions raised to the power of other functions.
-        </li>
-        <li>
-          <a href="Non-Elementary.pdf" target="_blank"><strong>Non-Elementary Antiderivatives</strong></a>:
-          A collection of non-elementary antiderivatives and how to integrate them.
-        </li>
-        <li>
-          <a href="Project_3-1.pdf" target="_blank"><strong>Construction of the Real Numbers from the Rationals</strong></a>:
-          A summary of how the reals can be constructed from the rationals using Dedekind cuts.
-        </li>
-      </ul>
+      <div class="group">
+        <h3 class="group-title">Analysis and calculus</h3>
+        <ul class="entries">
+          <li>
+            <a class="title" href="Euler.pdf" target="_blank" rel="noopener">Euler's Identity and Formula</a>
+            <p>A proof and explanation of Euler's formula, with applications.</p>
+          </li>
+          <li>
+            <a class="title" href="Factorial.pdf" target="_blank" rel="noopener">The Derivative of a Factorial</a>
+            <p>Differentiating the factorial by extending it through the Gamma function.</p>
+          </li>
+          <li>
+            <a class="title" href="LogDif.pdf" target="_blank" rel="noopener">Logarithmic Differentiation</a>
+            <p>Differentiating functions raised to the power of other functions.</p>
+          </li>
+          <li>
+            <a class="title" href="Non-Elementary.pdf" target="_blank" rel="noopener">Non-Elementary Antiderivatives</a>
+            <p>A collection of non-elementary antiderivatives and techniques for integrating them.</p>
+          </li>
+          <li>
+            <a class="title" href="Project_3-1.pdf" target="_blank" rel="noopener">Constructing the Reals from the Rationals</a>
+            <p>Building the real numbers from the rationals with Dedekind cuts.</p>
+          </li>
+        </ul>
+      </div>
 
-      <h3>Numerical Methods</h3>
-      <ul>
-        <li>
-          <a href="NumericalMethods.pdf" target="_blank"><strong>Numerical Methods</strong></a>:
-          A comparison of modern numerical methods for solving differential equations and their error.
-        </li>
-        <li>
-          <a href="Project3.pdf" target="_blank"><strong>Phase Space and Model Predictive Control</strong></a>:
-          Overview of phase space, a powerful way to visualize differential equations and a simple model predictive control example.
-        </li>
-      </ul>
+      <div class="group">
+        <h3 class="group-title">Numerical methods</h3>
+        <ul class="entries">
+          <li>
+            <a class="title" href="NumericalMethods.pdf" target="_blank" rel="noopener">Numerical Methods for Differential Equations</a>
+            <p>A comparison of modern numerical methods for differential equations and their error.</p>
+          </li>
+          <li>
+            <a class="title" href="Project3.pdf" target="_blank" rel="noopener">Phase Space and Model Predictive Control</a>
+            <p>Visualizing differential equations in phase space, with a simple model predictive control example.</p>
+          </li>
+        </ul>
+      </div>
 
-      <h3>Linear Algebra and Machine Learning</h3>
-      <ul>
-        <li>
-          <a href="ProjectTwo.pdf" target="_blank"><strong>Singular Value Decomposition</strong></a>:
-          An introduction and concrete example of Singular Value Decomposition, a foundational machine learning algorithm.
-        </li>
-      </ul>
+      <div class="group">
+        <h3 class="group-title">Linear algebra and machine learning</h3>
+        <ul class="entries">
+          <li>
+            <a class="title" href="ProjectTwo.pdf" target="_blank" rel="noopener">Singular Value Decomposition</a>
+            <p>An introduction to the SVD with a worked example.</p>
+          </li>
+        </ul>
+      </div>
 
-      <h3>Interdisciplinary</h3>
-      <ul>
-        <li>
-          <a href="Muisc_and_Math.pdf" target="_blank"><strong>Mathematics and Music</strong></a>:
-          Exploring some of the ways music can be described using mathematics through pitch, intervals, and overlays.
-        </li>
-      </ul>
-    </section>
-
-    <section id="preprints">
-      <h2>Preprints</h2>
-      <ul>
-        <li>
-          <a href="spotify_research.pdf" target="_blank"><strong>Genre and Temporal Dynamics in Spotify Popularity Prediction</strong></a>:
-          OLS, genre–year interactions, and random forest on a large Spotify track dataset; analysis of how audio features and genre relate to popularity over time (March 2026).
-        </li>
-      </ul>
-      <p class="citation">
-        Hausner, R. (2026). <em>Genre and temporal dynamics in Spotify popularity
-        prediction.</em> SocArXiv. https://doi.org/10.31235/osf.io/vba8f_v1
-      </p>
-    </section>
-
-    <section id="research">
-      <h2>Research</h2>
-      <div class="research-item">
-        <h3>Analyzing My Classroom: Acoustic Modeling Using the Finite-Difference Time-Domain Method</h3>
-        <button type="button" class="collapsible">View Abstract</button>
-        <div class="content" style="display: none;">
-          <p>
-            <strong>Abstract: </strong>Our senses are one of the most vital parts of how we understand our surroundings. One environment that students and faculty at USC spend most of their time in, is in the classroom. Sound travels as a wave, and can be described mathematically using a partial differential equation, the wave equation. We wanted to understand how sound travels in a USC classroom and compare our understanding in the real world to simulated data, using a numerical method, Finite-Difference Time-Domain (FDTD). This connects the field of acoustics with the field of mathematics. In order to accurately simulate the acoustics of the room, we needed to measure the physical properties of the room, such as the length, width, and height of the space. It is crucial to understand whether sound is going to be reflected or absorbed, and that is dependent on the material of the space. We then used a source at a position in the space and a microphone to record that source, creating an impulse response. We then analyzed these for reverberation times. By acoustically analyzing DMC 157, we found that there are extremely high reverberation times (14-24 seconds), at speaking frequencies (80-300 Hz), where an average classroom should have a reverberation time between 0.6 and 0.7 seconds. This means that the materials in DMC 157 are very reflective, causing copies of the initial sound wave to propagate, causing the initial sound to emanate for longer. We also found that as frequency increases, reverberation time decreases due to higher frequencies being more directional. Using FDTD, we ran a simulation using the numerical scheme and the geometry of the room, by playing a source and receiver in the locations that were in the classroom. The simulation confirmed our results that the reverberation in DMC 157 is very high.
-          </p>
-        </div>
-        <p>
-          <strong>Presented at:</strong> University of Southern California Undergraduate Symposium for Creative and Scholarly Work, USC, April 2025.
-        </p>
-        <p>
-          <a href="Using Finite-Difference Time (48 x 36 in).pdf" target="_blank">[View Poster PDF]</a>
-        </p>
+      <div class="group">
+        <h3 class="group-title">Interdisciplinary</h3>
+        <ul class="entries">
+          <li>
+            <a class="title" href="Muisc_and_Math.pdf" target="_blank" rel="noopener">Mathematics and Music</a>
+            <p>Describing pitch, intervals, and overlays mathematically.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section id="conferences">
-      <h2>Conferences & Presentations</h2>
-      <div class="conference-item">
-        <h3>University of Southern California Undergraduate Symposium for Creative and Scholarly Work</h3>
-        <p>
-          <strong>Presentation:</strong> Acoustic Modeling Sound Propagation in Classrooms Using Finite-Difference Time-Domain
-        </p>
-        <p>
-          <strong>Location:</strong> University of Southern California<br>
-          <strong>Date:</strong> April 2025
-        </p>
-      </div>
-    </section>
-
-    <section id="about">
+    <section id="about" class="block">
       <h2>About</h2>
-      <p>My name is Ryan Hausner and I am a current undergraduate student at the University of Southern California in Los Angeles, California. 
-        My current degree program is Applied and Computational Mathematics (BS). 
-      My work focuses on mathematical modeling, numerical methods, and data science. 
-    I am interested in pursuing a career in actuarial science or data science and have passed SOA Exam P. </p>
-    </section>
-
-    <section id="tech-stack">
-      <h2>Tech Stack</h2>
-      <div class="tech-stack">
-        <div class="tech-group">
-          <h3>Languages</h3>
-          <div class="tech-badges">
-            <span class="tech-badge">Python</span>
-            <span class="tech-badge">R</span>
-            <span class="tech-badge">SQL</span>
-            <span class="tech-badge">C++</span>
-          </div>
-        </div>
-        <div class="tech-group">
-          <h3>Python Libraries</h3>
-          <div class="tech-badges">
-            <span class="tech-badge">pandas</span>
-            <span class="tech-badge">numpy</span>
-            <span class="tech-badge">scikit-learn</span>
-            <span class="tech-badge">matplotlib</span>
-            <span class="tech-badge">statsmodels</span>
-            <span class="tech-badge">FastAPI</span>
-          </div>
-        </div>
-        <div class="tech-group">
-          <h3>R Packages</h3>
-          <div class="tech-badges">
-            <span class="tech-badge">ggplot2</span>
-            <span class="tech-badge">tidyverse</span>
-            <span class="tech-badge">infer</span>
-            <span class="tech-badge">ranger</span>
-          </div>
-        </div>
-        <div class="tech-group">
-          <h3>Machine Learning</h3>
-          <div class="tech-badges">
-            <span class="tech-badge">Linear &amp; Logistic Regression</span>
-            <span class="tech-badge">Random Forests</span>
-            <span class="tech-badge">KNN</span>
-            <span class="tech-badge">Time Series Analysis</span>
-          </div>
-        </div>
-        <div class="tech-group">
-          <h3>Tools &amp; Platforms</h3>
-          <div class="tech-badges">
-            <span class="tech-badge">Git/GitHub</span>
-            <span class="tech-badge">SQLite</span>
-            <span class="tech-badge">Quarto</span>
-            <span class="tech-badge">Google Sheets API</span>
-            <span class="tech-badge">Alpaca API</span>
-            <span class="tech-badge">Ubuntu Linux</span>
-          </div>
-        </div>
+      <div class="prose">
+        <p>I'm an undergraduate at the University of Southern California studying Applied and Computational Mathematics, on the actuarial science and data science tracks, graduating in May 2027. My work focuses on mathematical modeling, numerical methods, and data science.</p>
+        <p>I'm pursuing a career in actuarial science or data science and have passed SOA Exam P. I'm also co-founder and CTO of TradesLink, an AI-powered contractor marketplace.</p>
       </div>
     </section>
 
-    <hr>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:r.hausner14@gmail.com">r.hausner14@gmail.com</a></p>
+    <section id="skills" class="block">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd>Python, R, SQL, C++</dd>
+        <dt>Python</dt>
+        <dd>pandas, NumPy, scikit-learn, statsmodels, matplotlib, FastAPI</dd>
+        <dt>R</dt>
+        <dd>tidyverse, ggplot2, infer, ranger</dd>
+        <dt>Methods</dt>
+        <dd>Linear and logistic regression, random forests, k-nearest neighbors, time series analysis</dd>
+        <dt>Tools</dt>
+        <dd>Git and GitHub, SQLite, Quarto, Google Sheets API, Alpaca API, Ubuntu Linux</dd>
+      </dl>
     </section>
 
-    <a href="https://www.linkedin.com/in/ryan-hausner-9b3802238/" target="_blank">
-      <img src="linkedin.png" alt="LinkedIn" style="width: 37px; height: 37px;">
-    </a>
+    <section id="contact" class="block">
+      <h2>Contact</h2>
+      <div class="prose">
+        <p>I'm happy to talk about any of this work or about collaborating on a project. Email me at <a href="mailto:r.hausner14@gmail.com">r.hausner14@gmail.com</a>.</p>
+      </div>
+    </section>
+  </main>
 
-    <a href="https://github.com/ryanh614" target="_blank">
-      <img src="github.png" alt="GitHub" style="width: 37px; height: 37px;">
-    </a>
+  <footer>
+    <p>&copy; 2026 Ryan Hausner</p>
+  </footer>
 
-    <p>&copy; 2026 Ryan Hausner. All rights reserved.</p>
-  </div>
   <script src="script.js"></script>
 </body>
 </html>
