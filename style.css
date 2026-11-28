@@ -226,7 +226,7 @@ footer p { margin: 0; }
 .about-grid { display: flex; gap: 2rem; align-items: flex-start; }
 .headshot {
   width: 180px; height: 180px; flex-shrink: 0;
-  object-fit: cover; border-radius: 50%;
+  object-fit: cover; object-position: center 38%; border-radius: 50%;
   border: 3px solid var(--accent);
 }
 @media (max-width: 560px) {
