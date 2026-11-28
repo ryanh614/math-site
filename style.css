@@ -1,5 +1,5 @@
 /* ryansmath.com
-   Palette: graph-paper blue on a cool white, navy ink. */
+   Palette: USC cardinal and gold on a cool white, navy ink. */
 :root {
   --paper: #fbfcfe;
   --ink: #14213d;
@@ -7,8 +7,8 @@
   --muted: #5d6677;
   --rule: #dbe2ec;
   --grid: #e7edf5;
-  --accent: #1f5fad;
-  --accent-soft: #e8f0fa;
+  --accent: #990000;       /* USC cardinal */
+  --accent-soft: #f8eaea;
 
   --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
   --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -25,8 +25,8 @@
     --muted: #95a0b3;
     --rule: #25324a;
     --grid: #182338;
-    --accent: #7fb0ef;
-    --accent-soft: #1a2a44;
+    --accent: #ffcc00;       /* USC gold */
+    --accent-soft: #2e2410;
   }
 }
 
@@ -63,6 +63,7 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; text-decora
   background: color-mix(in srgb, var(--paper) 90%, transparent);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
+  border-top: 3px solid #ffcc00;
   border-bottom: 1px solid var(--rule);
 }
 .topbar-inner {
@@ -219,4 +220,15 @@ footer p { margin: 0; }
   .cite { flex-direction: column; }
   .skills { grid-template-columns: 1fr; gap: 0.2rem; }
   .skills dd { margin-bottom: 0.8rem; }
+}
+
+/* About: headshot */
+.about-grid { display: flex; gap: 2rem; align-items: flex-start; }
+.headshot {
+  width: 180px; height: 180px; flex-shrink: 0;
+  object-fit: cover; border-radius: 50%;
+  border: 3px solid var(--accent);
+}
+@media (max-width: 560px) {
+  .about-grid { flex-direction: column; align-items: center; }
 }
